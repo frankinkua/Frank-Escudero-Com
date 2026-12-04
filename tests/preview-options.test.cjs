@@ -115,4 +115,30 @@ describe("homepage design options", () => {
       assert.doesNotMatch(page.html, /\d{7,}/);
     });
   }
+
+  const voices = ["a3-1", "a3-2", "a3-3"].map((id) => ({
+    id,
+    html: fs.readFileSync(path.join(root, "preview", id, "index.html"), "utf8"),
+  }));
+
+  for (const page of voices) {
+    it(`voice ${page.id} inspires without a sales pitch`, () => {
+      const text = page.html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+      assert.match(text, /I solve problems and design artificial brains since 1996/);
+      assert.match(text, /Ukraine/);
+      assert.match(text, /InkuA/);
+      assert.match(text, /Placeholder/);
+      assert.match(text, /Write to me/);
+      assert.match(page.html, /id="films"/);
+      assert.match(page.html, /frank@inkua\.eu/);
+      assert.doesNotMatch(page.html, /Sources, references/);
+      assert.doesNotMatch(text, /180M|Santander|Forbes|hire me|consulting/i);
+      assert.doesNotMatch(page.html, /<script/i);
+      assert.doesNotMatch(page.html, /autoplay/i);
+      assert.equal((page.html.match(/<h1[\s>]/g) || []).length, 1);
+      for (const pattern of [...banned, ...profileBanned]) {
+        assert.doesNotMatch(page.html, pattern, pattern.toString());
+      }
+    });
+  }
 });
