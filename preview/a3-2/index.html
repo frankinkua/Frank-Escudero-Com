@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="color-scheme" content="dark" />
+    <title>Frank Escudero — A3, a letter</title>
+    <meta
+      name="description"
+      content="A letter from Frank Escudero. The films are still dark. Under them, a note about curiosity, Christmas, a small boat, InkuA, and Ukraine."
+    />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../../assets/fonts/instrument-serif.ttf" as="font" type="font/ttf" crossorigin />
+    <style>
+      @font-face { font-family: "Instrument Serif"; src: url("../../assets/fonts/instrument-serif.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+      @font-face { font-family: "Instrument Serif"; src: url("../../assets/fonts/instrument-serif-italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+      @font-face { font-family: "DM Sans"; src: url("../../assets/fonts/dm-sans.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+      @font-face { font-family: "DM Sans"; src: url("../../assets/fonts/dm-sans-medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+      :root { color-scheme: dark; --bg: #050505; --ink: #f4f4f2; --muted: #b7b7b2; --line: rgba(244,244,242,.18); --silver: #d9d9d4; --serif: "Instrument Serif", Georgia, serif; --sans: "DM Sans", "Segoe UI", sans-serif; }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; overflow-x: clip; }
+      img { max-width: 100%; height: auto; display: block; }
+      a { color: var(--ink); }
+      :focus-visible { outline: 2px solid var(--silver); outline-offset: 3px; }
+      .skip { position: absolute; left: .75rem; top: -4rem; background: #fff; color: #000; padding: .7rem 1rem; text-decoration: none; z-index: 20; }
+      .skip:focus { top: .75rem; }
+      [id] { scroll-margin-top: 4.5rem; }
+      .wrap { width: min(1100px, calc(100% - 2.2rem)); margin-inline: auto; }
+      .top { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; min-height: 3.4rem; }
+      .brand { text-decoration: none; letter-spacing: .22em; text-transform: uppercase; font-size: .78rem; margin-right: auto; }
+      nav { display: flex; flex-wrap: wrap; gap: .2rem .8rem; }
+      nav a { color: var(--muted); text-decoration: none; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; min-height: 44px; display: inline-flex; align-items: center; }
+      nav a[aria-current="page"] { color: #fff; }
+      .screen { background: #000; padding: 1.2rem 0 2rem; }
+      .letterbox { background: #000; border-block: 18px solid #000; }
+      .now { margin: 0 0 .7rem; letter-spacing: .2em; text-transform: uppercase; font-size: .72rem; color: var(--muted); }
+      .screens { display: grid; gap: .6rem; }
+      .gate { aspect-ratio: 16/9; background: radial-gradient(circle at 50% 40%, #2a2a2a, #0a0a0a 70%); display: grid; place-items: center; text-align: center; padding: 1rem; position: relative; }
+      .gate::before, .gate::after { content: ""; position: absolute; left: 8%; right: 8%; height: 1px; background: rgba(255,255,255,.35); }
+      .gate::before { top: 18%; } .gate::after { bottom: 18%; }
+      .gate strong { display: block; font-family: var(--serif); font-weight: 400; font-size: clamp(1.6rem, 4vw, 2.4rem); letter-spacing: .04em; }
+      .gate span { color: var(--muted); font-size: .85rem; }
+      .title-block { padding: 2rem 0 1rem; }
+      h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1; letter-spacing: -.03em; max-width: 18ch; }
+      .dek { color: var(--muted); max-width: 38rem; }
+      .stories { padding: 1rem 0 2rem; }
+      .stories h2, .write h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0 0 .8rem; }
+      .story { display: grid; gap: .7rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+      .story h3 { margin: 0; font-size: 1.25rem; font-weight: 500; }
+      .story p { margin: .3rem 0 0; color: var(--muted); }
+      .story img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+      .meta { letter-spacing: .12em; text-transform: uppercase; font-size: .72rem; color: var(--silver); }
+      .write { padding: 1rem 0 3rem; }
+      .mail { display: inline-flex; align-items: center; min-height: 48px; padding: .65rem 1rem; border: 1px solid #fff; text-decoration: none; }
+      .mail:hover { background: #fff; color: #000; }
+      .sources, .note { color: var(--muted); max-width: 40rem; }
+      footer { border-top: 1px solid var(--line); padding: 1rem 0 1.6rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; font-size: .88rem; }
+      footer a { color: #fff; }
+      @media (min-width: 860px) {
+        .screens { grid-template-columns: 1fr 1.35fr 1fr; align-items: center; }
+        .screens .gate:nth-child(2) { aspect-ratio: 16/8; }
+        .story { grid-template-columns: 180px 1fr 220px; align-items: center; }
+        .story.no-photo { grid-template-columns: 180px 1fr; }
+      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="wrap top">
+      <a class="brand" href="#films">Frank Escudero</a>
+      <nav aria-label="Option A variations">
+        <a href="../a3-1/">Lines</a>
+        <a href="./" aria-current="page">Letter</a>
+        <a href="../a3-3/">Lessons</a>
+        <a href="../">All</a>
+      </nav>
+    </div>
+    <main id="main" tabindex="-1">
+      <section class="screen" id="films" aria-labelledby="films-title">
+        <div class="letterbox wrap">
+          <p class="now" id="films-title">Films · nothing plays yet</p>
+          <div class="screens">
+            <article class="gate">
+              <div>
+                <strong>Placeholder</strong>
+                <span>01 · title and year missing</span>
+              </div>
+            </article>
+            <article class="gate">
+              <div>
+                <strong>Placeholder</strong>
+                <span>02 · no video file, no link</span>
+              </div>
+            </article>
+            <article class="gate">
+              <div>
+                <strong>Placeholder</strong>
+                <span>03 · poster still to come</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <header class="title-block wrap" id="top">
+        <h1>I solve problems and design artificial brains since 1996.</h1>
+        <p class="dek">Dear you. The films are not here yet, so this is a letter instead. I hope you leave with one useful itch.</p>
+      </header>
+
+      <section class="stories wrap" aria-labelledby="stories-title">
+        <h2 id="stories-title">A letter</h2>
+        <article class="story no-photo">
+          <p class="meta"><time datetime="1996">1996</time></p>
+          <div>
+            <h3>One person, not a crowd</h3>
+            <p>I am Frank. German and Argentine. Spanish is home. Since 1996 I have been trying to make machines that help a single person. That is a good problem to give a life to. If you have a question that will not leave you alone, stay with it longer than feels polite.</p>
+          </div>
+        </article>
+        <article class="story">
+          <p class="meta">A Christmas</p>
+          <div>
+            <h3>We called it Santa’s Call</h3>
+            <p>For six years, in seventeen countries, a child could receive a call and a little film that knew their name. It was Coca-Cola’s Christmas, and I built the platform. The set looked like a clock you could walk into. One Christmas Eve I kept watch from the dinner table, because the night does not pause. We came back the next year, and the next. If your first version is clumsy, that is not the end of it. Come back.</p>
+          </div>
+          <img src="../../inbox/media/images/coca-cola-santas-call-studio.webp" width="939" height="704" alt="Santa’s Call studio set with wooden gears and clocks." loading="lazy" />
+        </article>
+        <article class="story">
+          <p class="meta"><time datetime="2019">2019</time></p>
+          <div>
+            <h3>A boat, built small</h3>
+            <p>I wanted to know if a small boat could find its own way. So I built one on a bench: a hull, a propeller, a Raspberry Pi Zero, a GPS module. No ceremony. A lot of wanting to know. If your idea does not fit a big room, build the version that fits on a table. What would you try if the smallest version were allowed?</p>
+          </div>
+          <img src="../../inbox/media/images/drones-navales-gps-bench.webp" width="408" height="419" alt="Raspberry Pi Zero boards wired to a GPS module on a workbench." loading="lazy" />
+        </article>
+        <article class="story">
+          <p class="meta">InkuA</p>
+          <div>
+            <h3>The part I give back</h3>
+            <p>InkuA is a civic home for people who can build and have not been handed the room yet. Talent has no postcode. We have sat in workshops, and once in the European Parliament, talking about how to take care of each other online. If that is your kind of room, <a href="https://inkua.eu/">come through the door</a>.</p>
+          </div>
+          <img src="../../inbox/media/images/inkua-workshop-workbook.webp" width="1280" height="960" alt="Hands completing an InkuA workshop workbook." loading="lazy" />
+        </article>
+        <article class="story no-photo">
+          <p class="meta">Ukraine</p>
+          <div>
+            <h3>When the work got heavy</h3>
+            <p>During the invasion, that work reached Ukraine. I have sat with politicians and talked about how NGOs grow stronger. The part I trust is this: an organisation holds because people practice, not because a speech was loud. If you can help someone hold, do that.</p>
+          </div>
+        </article>
+        <article class="story">
+          <p class="meta">A life, too</p>
+          <div>
+            <h3>Please go outside</h3>
+            <p>There is a bow, and snow when I can reach it, and a Rottweiler who has never read a page like this. The making is better when you remember you are a person. Take yourself out of the chair before you decide the day is done.</p>
+          </div>
+          <img src="../../inbox/media/images/frank-with-dog.webp" width="1062" height="942" alt="Frank Escudero at home beside his Rottweiler." loading="lazy" />
+        </article>
+      </section>
+
+      <section class="write wrap" id="write">
+        <h2>Write to me.</h2>
+        <p class="dek">If you are making something and want a person on the other side, I will read.</p>
+        <p><a class="mail" href="mailto:frank@inkua.eu">frank@inkua.eu</a></p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>A3, as a letter. The live homepage is unchanged.</p>
+      <p><a href="../a3-1/">Lines</a> · <a href="../a3-3/">Lessons</a> · <a href="../a3/">A3</a> · <a href="../../">Live site</a></p>
+    </footer>
+  </body>
+</html>

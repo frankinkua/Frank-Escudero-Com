@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#f3e6d4" />
+    <meta name="color-scheme" content="light" />
+    <title>Frank Escudero — Option C, manifesto</title>
+    <meta
+      name="description"
+      content="A letter from Frank Escudero, founder of InkuA. Technology in the service of people, from Frankfurt, open to relocation. Design option C."
+    />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../../assets/fonts/instrument-serif-italic.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <style>
+      @font-face {
+        font-family: "Instrument Serif";
+        src: url("../../assets/fonts/instrument-serif.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Instrument Serif";
+        src: url("../../assets/fonts/instrument-serif-italic.ttf") format("truetype");
+        font-weight: 400;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "DM Sans";
+        src: url("../../assets/fonts/dm-sans.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "DM Sans";
+        src: url("../../assets/fonts/dm-sans-medium.ttf") format("truetype");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        color-scheme: light;
+        --bg: #f3e6d4;
+        --paper: #fff8ef;
+        --ink: #2b2118;
+        --muted: #6d5646;
+        --clay: #9c341c;
+        --line: rgba(43, 33, 24, 0.16);
+        --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+        --sans: "DM Sans", "Segoe UI", sans-serif;
+      }
+
+      *,
+      *::before,
+      *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background:
+          radial-gradient(1200px 500px at 10% -10%, rgba(255, 248, 239, 0.8), transparent 50%),
+          var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 1.08rem;
+        line-height: 1.65;
+        overflow-x: clip;
+      }
+      img { max-width: 100%; height: auto; display: block; }
+      a { color: var(--clay); text-underline-offset: 0.18em; }
+      :focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; }
+
+      .skip {
+        position: absolute;
+        left: 0.75rem;
+        top: -4rem;
+        z-index: 20;
+        background: var(--ink);
+        color: var(--paper);
+        padding: 0.7rem 1rem;
+        text-decoration: none;
+      }
+      .skip:focus { top: 0.75rem; }
+      [id] { scroll-margin-top: 5.5rem; }
+
+      .wrap { width: min(1040px, calc(100% - 2.4rem)); margin-inline: auto; }
+
+      .site-header { padding: 0.4rem 0; }
+      .site-header .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem 1rem;
+        align-items: center;
+      }
+      .brand {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 1.4rem;
+        color: var(--ink);
+        text-decoration: none;
+        margin-right: auto;
+      }
+      .options, .section-nav { display: flex; flex-wrap: wrap; gap: 0.2rem 0.85rem; }
+      .options a, .section-nav a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 0.82rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .options a[aria-current="page"] { color: var(--clay); }
+      .options a:hover, .section-nav a:hover { color: var(--ink); }
+
+      .letter { padding: 1.5rem 0 2rem; }
+      .kicker {
+        margin: 0 0 0.8rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        font-size: 0.76rem;
+        color: var(--clay);
+      }
+      h1 {
+        margin: 0;
+        font-family: var(--serif);
+        font-style: italic;
+        font-weight: 400;
+        font-size: clamp(2.6rem, 6.5vw, 5rem);
+        line-height: 0.98;
+        letter-spacing: -0.03em;
+        max-width: 16ch;
+      }
+      .letter-grid { display: grid; gap: 1.6rem; margin-top: 1.6rem; }
+      .prose p { margin: 0 0 1rem; }
+      .prose p:last-child { margin-bottom: 0; }
+      .portrait { margin: 0; }
+      .portrait img {
+        width: 100%;
+        border-radius: 1.4rem 1.4rem 0.4rem 1.4rem;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+        object-position: center 18%;
+      }
+      figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 0.5rem; }
+
+      .inkua {
+        background: var(--paper);
+        border-radius: 1.4rem;
+        padding: 1.4rem 1.2rem 1.5rem;
+        margin: 0.5rem 0 2rem;
+      }
+      .inkua h2 {
+        margin: 0 0 0.6rem;
+        font-family: var(--serif);
+        font-weight: 400;
+        font-style: italic;
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+      }
+      .inkua p { margin: 0 0 0.9rem; }
+      .visit {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        padding: 0.65rem 1rem;
+        background: var(--clay);
+        color: #fff8ef;
+        text-decoration: none;
+        border-radius: 999px;
+        font-weight: 500;
+      }
+      .visit:hover { background: #7d2916; }
+      .link-row { display: flex; flex-wrap: wrap; gap: 0.75rem 1.2rem; align-items: center; }
+      .quiet { color: var(--clay); min-height: 48px; display: inline-flex; align-items: center; }
+
+      .people {
+        display: grid;
+        gap: 1rem;
+        margin-bottom: 2.2rem;
+      }
+      .people figure { margin: 0; }
+      .people img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        border-radius: 0.8rem;
+      }
+
+      .also h2 {
+        font-family: var(--serif);
+        font-style: italic;
+        font-weight: 400;
+        font-size: clamp(1.8rem, 4vw, 2.6rem);
+        margin: 0 0 0.4rem;
+        letter-spacing: -0.03em;
+      }
+      .facts { list-style: none; padding: 0; margin: 0.6rem 0 0; }
+      .facts li {
+        padding: 0.75rem 0;
+        border-top: 1px solid var(--line);
+        display: grid;
+        gap: 0.1rem;
+      }
+      .facts strong { font-weight: 500; }
+      .facts span { color: var(--muted); }
+
+      .close {
+        margin: 2.4rem 0 3rem;
+        display: grid;
+        gap: 1.2rem;
+      }
+      .close h2 {
+        margin: 0;
+        font-family: var(--serif);
+        font-style: italic;
+        font-weight: 400;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.02;
+        letter-spacing: -0.03em;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 52px;
+        padding: 0.75rem 1.15rem;
+        background: var(--ink);
+        color: var(--paper);
+        text-decoration: none;
+        border-radius: 999px;
+        font-weight: 500;
+      }
+      .btn:hover { background: #1a120e; }
+      .sources { color: var(--muted); max-width: 36rem; }
+      .dog img {
+        width: min(100%, 420px);
+        border-radius: 1rem;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+      }
+
+      .site-footer {
+        border-top: 1px solid var(--line);
+        padding: 1.1rem 0 1.8rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.2rem;
+        justify-content: space-between;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      .site-footer a { color: var(--ink); }
+
+      @media (min-width: 800px) {
+        .letter { padding-top: 2.4rem; }
+        .letter-grid { grid-template-columns: 1.15fr 0.85fr; align-items: start; gap: 2.4rem; }
+        .inkua { padding: 2rem 2.1rem; }
+        .people { grid-template-columns: 1.1fr 0.9fr; }
+        .people figure:first-child { grid-row: span 2; }
+        .people figure:first-child img { height: 100%; aspect-ratio: auto; object-fit: cover; }
+        .close { grid-template-columns: 1.2fr 0.8fr; align-items: center; }
+        .facts { grid-template-columns: 1fr 1fr; }
+        .facts li:nth-child(odd) { padding-right: 1.4rem; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="#top">Frank Escudero</a>
+        <nav class="options" aria-label="Design options">
+          <a href="../a/">A · Cinematic</a>
+          <a href="../b/">B · Executive</a>
+          <a href="./" aria-current="page">C · Manifesto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <article class="letter wrap" id="letter">
+        <p class="kicker" id="top">A letter from Frankfurt · Open to relocation</p>
+        <h1>I solve problems and design artificial brains since 1996.</h1>
+        <div class="letter-grid">
+          <div class="prose">
+            <p>I’m Frank. German-Argentine. I founded InkuA because the interesting talent is rarely standing in the obvious postcode, and because technology that only serves the people already in the room is a smaller idea than it pretends to be.</p>
+            <p>The machines were always part of it. Since 1996 the work has been solving problems and designing artificial brains: systems with enough judgement to be useful to a particular person, not a crowd average. That is the playful part, and the serious part.</p>
+            <p>The practice has a shape. Consulting. Boards and Beiräte. C-level responsibility as CTO or Chief AI Officer. Audits. Vertical and horizontal integration, from industry to cloud, with the technology that is actually current. AI and agent-swarm work.</p>
+            <p>I ran Coca-Cola’s Christmas campaign, Santa’s Call, for six years across seventeen countries, on my own full-stack personalised platform. I have done banking projects for more than ten banks. In 2019 I prototyped an AI and GPS naval drone. I have advised presidential campaigns on IT, marketing, communications, and dashboards.</p>
+            <p>Spanish is home. English is fluent. German is B1, and I work from Frankfurt am Main.</p>
+          </div>
+          <figure class="portrait">
+            <img
+              src="../../inbox/media/images/frank-speaking-frankfurt.webp"
+              width="960"
+              height="1280"
+              alt="Frank Escudero speaking on stage with a microphone, in front of a blue InkuA screen in Frankfurt."
+              fetchpriority="high"
+            />
+            <figcaption>InkuA, on stage in Frankfurt. The point of the microphone is the room.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <section class="wrap" id="inkua" aria-labelledby="inkua-title">
+        <div class="inkua">
+          <p class="kicker">The mission</p>
+          <h2 id="inkua-title">Talent has no postcode.</h2>
+          <p>InkuA is the civic non-profit I founded. We hold workshops in Frankfurt. I have sat with an international InkuA group in the European Parliament in Brussels, and I spoke on cybersecurity preparedness at the SETOFF workshop there. During the invasion, the NGO work reached Ukraine. I have talked with politicians about how NGOs get stronger, not only louder.</p>
+          <p>Forbes 30 Promesas nominated a company I was part of. That is a nomination, not a win. Hackathon: Winner.</p>
+          <p class="link-row">
+            <a class="visit" href="https://inkua.eu/">Visit InkuA</a>
+            <a class="quiet" href="https://setoff-project.eu/wp-content/uploads/2023/07/PR_3RD_WORKSHOP_June2023.pdf">SETOFF workshop press release</a>
+          </p>
+        </div>
+        <div class="people">
+          <figure>
+            <img
+              src="../../inbox/media/images/frank-brussels-parliament.webp"
+              width="713"
+              height="449"
+              alt="Frank Escudero with an international InkuA group seated in the European Parliament in Brussels."
+              loading="lazy"
+            />
+            <figcaption>Brussels. InkuA in the Parliament, March 2023.</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../../inbox/media/images/inkua-workshop-workbook.webp"
+              width="1280"
+              height="960"
+              alt="Hands completing an InkuA strategy and self-efficacy workshop workbook."
+              loading="lazy"
+            />
+            <figcaption>A workbook, not a slogan. Frankfurt.</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../../inbox/media/images/setoff-panel-brussels.webp"
+              width="1024"
+              height="577"
+              alt="Frank Escudero seated at the speaker table during the SETOFF cybersecurity workshop in Brussels."
+              loading="lazy"
+            />
+            <figcaption>SETOFF, Brussels. Cybersecurity, said in public.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="also wrap" aria-labelledby="also-title">
+        <h2 id="also-title">And, so the scale is not a whisper.</h2>
+        <p>The mission sits on a career that already moves large numbers. The starred figures are owner-reported, not independently audited, and not pinned to one company.</p>
+        <ul class="facts">
+          <li><strong>180M+ personalised images</strong><span>Career total.*</span></li>
+          <li><strong>40M+ personalised videos</strong><span>Career total.*</span></li>
+          <li><strong>€9.0M a year to &lt;€0.5M</strong><span>VoIP run-rate, owner-reported.*</span></li>
+          <li><strong>185.2 Gbps · 1.4 µs</strong><span>On-premise AI cluster fabric.</span></li>
+        </ul>
+      </section>
+
+      <section class="close wrap" id="contact">
+        <div>
+          <p class="kicker">The invitation</p>
+          <h2>If this is the person you meant to find, write.</h2>
+          <p>Frankfurt am Main. Open to relocation. One email, and we book a conversation.</p>
+          <p><a class="btn" href="mailto:frank@inkua.eu?subject=A%20conversation%20with%20Frank">frank@inkua.eu</a></p>
+          <p class="sources">Sources, references and further information available on request — ideally face-to-face.</p>
+        </div>
+        <figure class="dog">
+          <img
+            src="../../inbox/media/images/frank-with-dog.webp"
+            width="1062"
+            height="942"
+            alt="Frank Escudero at home beside his Rottweiler."
+            loading="lazy"
+          />
+          <figcaption>Off the clock. There is a Rottweiler.</figcaption>
+        </figure>
+      </section>
+    </main>
+
+    <footer class="wrap site-footer">
+      <p>Design option C of 3. The live homepage is unchanged.</p>
+      <p><a href="../../">Live site</a> · <a href="../a/">Option A</a> · <a href="../b/">Option B</a></p>
+    </footer>
+  </body>
+</html>

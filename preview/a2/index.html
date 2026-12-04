@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#14110e" />
+    <meta name="color-scheme" content="dark" />
+    <title>Frank Escudero — A2, journal</title>
+    <meta
+      name="description"
+      content="A journal of Frank Escudero’s life and stories: Santa’s Call, banking, a 2019 naval drone, InkuA, Ukraine, and a films reel still waiting for the pictures."
+    />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../../assets/fonts/instrument-serif-italic.ttf" as="font" type="font/ttf" crossorigin />
+    <style>
+      @font-face { font-family: "Instrument Serif"; src: url("../../assets/fonts/instrument-serif.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+      @font-face { font-family: "Instrument Serif"; src: url("../../assets/fonts/instrument-serif-italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+      @font-face { font-family: "DM Sans"; src: url("../../assets/fonts/dm-sans.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+      @font-face { font-family: "DM Sans"; src: url("../../assets/fonts/dm-sans-medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+      :root { color-scheme: dark; --bg: #14110e; --card: #1c1814; --ink: #f7f1e6; --muted: #cbbba6; --line: rgba(228,194,122,.35); --gold: #e4c27a; --serif: "Instrument Serif", Georgia, serif; --sans: "DM Sans", "Segoe UI", sans-serif; }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; overflow-x: clip; }
+      img { max-width: 100%; height: auto; display: block; }
+      a { color: var(--gold); }
+      :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+      .skip { position: absolute; left: .75rem; top: -4rem; background: var(--ink); color: #14110e; padding: .7rem 1rem; text-decoration: none; z-index: 20; }
+      .skip:focus { top: .75rem; }
+      [id] { scroll-margin-top: 5rem; }
+      .wrap { width: min(1120px, calc(100% - 2.2rem)); margin-inline: auto; }
+      .mast { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: rgba(20,17,14,.94); z-index: 6; }
+      .mast .wrap { display: flex; flex-wrap: wrap; gap: .35rem 1rem; align-items: center; min-height: 3.5rem; }
+      .brand { color: var(--ink); text-decoration: none; font-family: var(--serif); font-style: italic; font-size: 1.35rem; margin-right: auto; }
+      nav { display: flex; flex-wrap: wrap; gap: .15rem .75rem; }
+      nav a { color: var(--muted); text-decoration: none; letter-spacing: .08em; text-transform: uppercase; font-size: .74rem; min-height: 44px; display: inline-flex; align-items: center; }
+      nav a[aria-current="page"] { color: var(--gold); }
+      .issue { padding: 2rem 0 1rem; display: grid; gap: .6rem; }
+      .eyebrow { margin: 0; letter-spacing: .18em; text-transform: uppercase; font-size: .72rem; color: var(--gold); }
+      h1 { margin: 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: .98; letter-spacing: -.03em; max-width: 16ch; }
+      .dek { margin: 0; color: var(--muted); max-width: 38rem; }
+      .grid { display: grid; gap: .8rem; padding-bottom: 2rem; }
+      .card { background: var(--card); border: 1px solid rgba(228,194,122,.18); padding: .9rem; display: flex; flex-direction: column; gap: .45rem; }
+      .card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+      .card h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 1.7rem; line-height: 1.05; letter-spacing: -.02em; }
+      .card p { margin: 0; color: var(--muted); }
+      .feature h2 { font-size: clamp(2rem, 4vw, 2.8rem); font-style: italic; }
+      .index { margin: 0; color: var(--gold); letter-spacing: .12em; text-transform: uppercase; font-size: .72rem; }
+      .reel { padding: 1rem 0 2.5rem; }
+      .reel h2 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(2rem, 4vw, 3rem); margin: .2rem 0 .4rem; }
+      .reel-row { display: grid; gap: .8rem; }
+      .slot { border-top: 1px solid var(--line); padding-top: .8rem; }
+      .gate { aspect-ratio: 2.2/1; background: #0e0c0a; display: grid; place-items: center; margin-bottom: .55rem; position: relative; }
+      .gate::before, .gate::after { content: ""; position: absolute; top: 0; bottom: 0; width: 14px; background: radial-gradient(circle, #4a3d2a 2.5px, transparent 3px) center / 14px 16px repeat-y; }
+      .gate::before { left: 0; } .gate::after { right: 0; }
+      .gate span, .slot h3 { letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; }
+      .gate span { color: var(--gold); }
+      .slot h3 { margin: 0 0 .25rem; font-weight: 500; }
+      .slot p { margin: 0; color: var(--muted); font-size: .92rem; }
+      .colophon { border-top: 1px solid var(--line); padding: 2rem 0 3rem; display: grid; gap: .8rem; }
+      .colophon h2 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(2rem, 4vw, 3rem); margin: 0; }
+      .mail { color: #1a140c; background: var(--gold); text-decoration: none; display: inline-flex; align-items: center; min-height: 48px; padding: .7rem 1rem; font-weight: 500; width: fit-content; }
+      .mail:hover { background: #f0d59a; }
+      .note, .sources { color: var(--muted); max-width: 40rem; }
+      footer { border-top: 1px solid var(--line); padding: 1rem 0 1.6rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: .5rem 1rem; justify-content: space-between; font-size: .88rem; }
+      footer a { color: var(--ink); }
+      @media (min-width: 800px) {
+        .grid { grid-template-columns: 1.3fr .7fr; }
+        .feature { grid-row: span 2; }
+        .span2 { grid-column: 1 / -1; display: grid; grid-template-columns: .8fr 1.2fr; gap: 1rem; align-items: center; }
+        .reel-row { grid-template-columns: repeat(3, 1fr); }
+      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap">
+        <a class="brand" href="#top">Frank Escudero</a>
+        <nav aria-label="Option A variations">
+          <a href="../a1/">A1 · Chapters</a>
+          <a href="./" aria-current="page">A2 · Journal</a>
+          <a href="../a3/">A3 · Films</a>
+          <a href="../">All</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <header class="issue wrap" id="top">
+        <p class="eyebrow">Journal of a life</p>
+        <h1>I solve problems and design artificial brains since 1996.</h1>
+        <p class="dek">I’m Frank. German-Argentine, founder of InkuA. What follows is a set of stories from the life: a Christmas that ran for six years, a small boat, a civic project, and the years in between.</p>
+      </header>
+
+      <div class="grid wrap">
+        <article class="card feature">
+          <p class="index">Story · Santa’s Call</p>
+          <img src="../../inbox/media/images/coca-cola-christmas-hero.webp" width="1280" height="659" alt="Coca-Cola Santa’s Call international Christmas platform." fetchpriority="high" />
+          <h2>Seventeen countries, six Christmases</h2>
+          <p>I ran Coca-Cola’s Santa’s Call on my own full-stack personalised platform. Video, live voice, and a physical clockwork studio. On Christmas Eve the production monitor — 48 cores, 252&nbsp;GB — sat at the dinner table so the peak would hold.</p>
+        </article>
+        <article class="card">
+          <p class="index"><time datetime="1996">1996</time></p>
+          <h2>First artificial brains</h2>
+          <p>The line on this page is the biography. Solving problems, designing artificial brains. Later, an on-premise fabric at 185.2&nbsp;Gbps and 1.4&nbsp;µs. The sentence came first.</p>
+        </article>
+        <article class="card">
+          <p class="index">Banks</p>
+          <img src="../../inbox/media/images/banco-galicia-event-venue.webp" width="503" height="671" alt="Live venue from a Banco Galicia commercial event." loading="lazy" />
+          <h2>More than ten banks</h2>
+          <p>Banking projects, including a Santander video studio and Banco Galicia’s live venue. The point was a message made for one person.</p>
+        </article>
+        <article class="card">
+          <p class="index"><time datetime="2019">2019</time></p>
+          <img src="../../inbox/media/images/drones-navales-gps-bench.webp" width="408" height="419" alt="Raspberry Pi Zero boards wired to a GPS module on a workbench." loading="lazy" />
+          <h2>Naval drone</h2>
+          <p>An AI and GPS prototype. Hull and propeller on one bench. A Raspberry Pi Zero and a u-blox module on the other.</p>
+        </article>
+        <article class="card">
+          <p class="index">Campaigns</p>
+          <h2>Dashboards under pressure</h2>
+          <p>I advised presidential campaigns on IT, marketing, communications, and dashboards. The picture had to be true, and it had to be true quickly.</p>
+        </article>
+        <article class="card span2">
+          <img src="../../inbox/media/images/inkua-workshop-workbook.webp" width="1280" height="960" alt="Hands completing an InkuA workshop workbook." loading="lazy" />
+          <div>
+            <p class="index">InkuA · and Ukraine</p>
+            <h2>Talent has no postcode</h2>
+            <p>I founded InkuA. Workshops, a group of us in the European Parliament in Brussels, and a cybersecurity talk at the SETOFF workshop. During the invasion the NGO work reached Ukraine. I have talked with politicians about strengthening NGOs. <a href="https://inkua.eu/">Visit InkuA</a>.</p>
+          </div>
+        </article>
+        <article class="card">
+          <p class="index">At home</p>
+          <img src="../../inbox/media/images/frank-with-dog.webp" width="1062" height="942" alt="Frank Escudero beside his Rottweiler." loading="lazy" />
+          <h2>Off the page</h2>
+          <p>A Rottweiler. A compound bow. Snow, when I can get to it. Spanish native, English fluent, German B1.</p>
+        </article>
+        <article class="card">
+          <p class="index">Said carefully</p>
+          <h2>Two marks</h2>
+          <p>Forbes 30 Promesas nominated a company I was part of. That is a nomination, not a win. Hackathon: Winner.</p>
+          <p>Personalised images passed 180M, videos passed 40M, and a telephony run-rate went from €9.0M a year to &lt;€0.5M. Owner-reported. Not independently audited. Not assigned here to one company.</p>
+        </article>
+      </div>
+
+      <section class="reel wrap" id="films" aria-labelledby="films-title">
+        <p class="eyebrow">The reel</p>
+        <h2 id="films-title">Films, when I can show them</h2>
+        <p class="dek">Placeholder cards only. The films I made are not on this page yet, so these gates do not play.</p>
+        <div class="reel-row">
+          <article class="slot">
+            <div class="gate" aria-hidden="true"><span>Placeholder</span></div>
+            <h3>Placeholder 01</h3>
+            <p>Needs a title and a year.</p>
+          </article>
+          <article class="slot">
+            <div class="gate" aria-hidden="true"><span>Placeholder</span></div>
+            <h3>Placeholder 02</h3>
+            <p>Needs a video file, or a YouTube or Vimeo link.</p>
+          </article>
+          <article class="slot">
+            <div class="gate" aria-hidden="true"><span>Placeholder</span></div>
+            <h3>Placeholder 03</h3>
+            <p>Needs a poster, once the film is real.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="colophon wrap" id="write">
+        <h2>Write, if you want the version that does not fit a card.</h2>
+        <p><a class="mail" href="mailto:frank@inkua.eu">frank@inkua.eu</a></p>
+        <p class="sources">Sources, references and further information available on request — ideally face-to-face.</p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>Variation A2. A journal of stories, plus an empty reel. The live homepage is unchanged.</p>
+      <p><a href="../a1/">A1</a> · <a href="../a3/">A3</a> · <a href="../a/">Original A</a> · <a href="../../">Live site</a></p>
+    </footer>
+  </body>
+</html>
