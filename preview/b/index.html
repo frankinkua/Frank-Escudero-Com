@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#f4f3ee" />
+    <meta name="color-scheme" content="light" />
+    <title>Frank Escudero — Option B, executive</title>
+    <meta
+      name="description"
+      content="Frank Escudero. Numbers first: personalised media at career scale, Santa’s Call across 17 countries, 10+ banks, Frankfurt. Design option B."
+    />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../../assets/fonts/dm-sans-medium.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <style>
+      @font-face {
+        font-family: "DM Sans";
+        src: url("../../assets/fonts/dm-sans.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "DM Sans";
+        src: url("../../assets/fonts/dm-sans-medium.ttf") format("truetype");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        color-scheme: light;
+        --bg: #f4f3ee;
+        --ink: #121410;
+        --muted: #5a5e56;
+        --line: #d5d3cb;
+        --pine: #12362f;
+        --pine-ink: #f4f7f5;
+        --sans: "DM Sans", "Segoe UI", sans-serif;
+        --mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", monospace;
+      }
+
+      *,
+      *::before,
+      *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 1.02rem;
+        line-height: 1.5;
+        overflow-x: clip;
+      }
+      img { max-width: 100%; height: auto; display: block; }
+      a { color: inherit; }
+      :focus-visible { outline: 2px solid var(--pine); outline-offset: 3px; }
+
+      .skip {
+        position: absolute;
+        left: 0.75rem;
+        top: -4rem;
+        z-index: 20;
+        background: var(--ink);
+        color: var(--bg);
+        padding: 0.7rem 1rem;
+        text-decoration: none;
+      }
+      .skip:focus { top: 0.75rem; }
+      [id] { scroll-margin-top: 5.5rem; }
+
+      .wrap { width: min(1080px, calc(100% - 2.2rem)); margin-inline: auto; }
+
+      .site-header {
+        border-bottom: 1px solid var(--ink);
+        background: var(--bg);
+        position: sticky;
+        top: 0;
+        z-index: 5;
+      }
+      .site-header .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem 1rem;
+        align-items: center;
+        min-height: 3.6rem;
+        padding: 0.35rem 0;
+      }
+      .brand {
+        font-weight: 500;
+        text-decoration: none;
+        letter-spacing: -0.03em;
+        margin-right: auto;
+      }
+      .options, .section-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 0.85rem; }
+      .options a, .section-nav a {
+        text-decoration: none;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 0.72rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .options a[aria-current="page"] { color: var(--ink); }
+      .options a:hover, .section-nav a:hover { color: var(--pine); }
+
+      .intro { padding: 2.2rem 0 1.4rem; }
+      .kicker {
+        margin: 0 0 0.8rem;
+        font-family: var(--mono);
+        font-size: 0.75rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--pine);
+      }
+      h1 {
+        margin: 0;
+        font-weight: 500;
+        letter-spacing: -0.045em;
+        line-height: 0.98;
+        font-size: clamp(2.35rem, 5.6vw, 4.3rem);
+        max-width: 18ch;
+      }
+      .who {
+        margin: 1rem 0 0;
+        max-width: 40rem;
+        color: var(--muted);
+        font-size: 1.08rem;
+      }
+      .actions { margin: 1.3rem 0 0; }
+      .intro .btn { min-height: 48px; }
+
+      .board {
+        display: grid;
+        grid-template-columns: 1fr;
+        border-top: 1px solid var(--ink);
+      }
+      .board article {
+        padding: 1.15rem 0 1.2rem;
+        border-bottom: 1px solid var(--line);
+      }
+      .board strong {
+        display: block;
+        font-weight: 500;
+        letter-spacing: -0.045em;
+        line-height: 0.9;
+        font-size: clamp(2.8rem, 8vw, 4.6rem);
+        font-variant-numeric: tabular-nums;
+      }
+      .board h3 {
+        margin: 0.55rem 0 0.15rem;
+        font-size: 1rem;
+        font-weight: 500;
+      }
+      .board p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+      .star { color: var(--pine); }
+
+      .note {
+        color: var(--muted);
+        font-size: 0.88rem;
+        max-width: 46rem;
+        margin: 1rem 0 0;
+      }
+
+      .practice, .proof, .contact { padding: 3rem 0 0; }
+      .practice h2, .proof h2, .contact h2 {
+        margin: 0 0 1rem;
+        font-size: 0.78rem;
+        font-family: var(--mono);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-weight: 500;
+        color: var(--pine);
+      }
+      .practice-grid, .proof-grid { display: grid; gap: 1.2rem; }
+      .practice-grid article { border-top: 1px solid var(--ink); padding-top: 0.8rem; }
+      .practice-grid h3 { margin: 0 0 0.3rem; font-size: 1.25rem; letter-spacing: -0.03em; font-weight: 500; }
+      .practice-grid p, .proof figcaption { margin: 0; color: var(--muted); }
+      .proof figure { margin: 0; }
+      .proof img {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        background: #e7e4dc;
+      }
+      .proof figcaption { margin-top: 0.45rem; font-size: 0.92rem; }
+
+      .marks {
+        display: grid;
+        gap: 0.8rem;
+        margin: 2.2rem 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .marks li {
+        display: grid;
+        gap: 0.15rem;
+        padding-top: 0.7rem;
+        border-top: 1px solid var(--line);
+      }
+      .marks strong { font-weight: 500; }
+      .marks span { color: var(--muted); }
+
+      .contact { padding-bottom: 3.5rem; }
+      .contact .ask {
+        margin: 0 0 1rem;
+        font-size: clamp(1.8rem, 4vw, 2.7rem);
+        letter-spacing: -0.04em;
+        line-height: 1.05;
+        font-weight: 500;
+        max-width: 18ch;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        min-height: 52px;
+        padding: 0.8rem 1.2rem;
+        background: var(--pine);
+        color: var(--pine-ink);
+        text-decoration: none;
+        font-weight: 500;
+      }
+      .btn:hover { background: #0c2823; }
+      .sources { color: var(--muted); max-width: 38rem; }
+
+      .site-footer {
+        border-top: 1px solid var(--ink);
+        padding: 1rem 0 1.6rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.2rem;
+        justify-content: space-between;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+      .site-footer a { color: var(--ink); }
+
+      @media (min-width: 720px) {
+        .board { grid-template-columns: repeat(3, 1fr); }
+        .board article { padding: 1.4rem 1.2rem 1.5rem 0; border-bottom: 1px solid var(--ink); }
+        .board article:nth-child(3n + 2),
+        .board article:nth-child(3n) { padding-left: 1.2rem; }
+        .practice-grid { grid-template-columns: repeat(3, 1fr); }
+        .proof-grid { grid-template-columns: 1.15fr 1fr 0.9fr; align-items: start; }
+        .marks { grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+      }
+      @media (min-width: 980px) {
+        .intro { padding-top: 3.2rem; display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 0.4rem 2rem; align-items: end; }
+        .who { margin: 0; }
+        .intro .actions { grid-column: 1 / -1; margin-top: 0.4rem; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="#top">Frank Escudero</a>
+        <nav class="options" aria-label="Design options">
+          <a href="../a/">A · Cinematic</a>
+          <a href="./" aria-current="page">B · Executive</a>
+          <a href="../c/">C · Manifesto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <header class="intro wrap" id="top">
+        <div>
+          <p class="kicker">Five-second brief · Frankfurt am Main · Open to relocation</p>
+          <h1>I solve problems and design artificial brains since 1996.</h1>
+        </div>
+        <p class="who">
+          Frank Escudero. German-Argentine founder of InkuA. Consulting, boards and Beiräte, C-level as CTO or Chief AI Officer. Audits. Integration from industry to cloud. AI and agent-swarm work.
+        </p>
+        <p class="actions"><a class="btn" href="mailto:frank@inkua.eu?subject=A%20conversation%20with%20Frank">Book a conversation</a></p>
+      </header>
+
+      <section class="wrap" id="numbers" aria-labelledby="numbers-title">
+        <h2 id="numbers-title" class="kicker">The figures</h2>
+        <div class="board">
+          <article>
+            <strong>1996</strong>
+            <h3>Still the start date</h3>
+            <p>Solving problems, designing artificial brains.</p>
+          </article>
+          <article>
+            <strong>17</strong>
+            <h3>Countries</h3>
+            <p>Santa’s Call, Coca-Cola’s Christmas campaign, on his own full-stack personalised platform.</p>
+          </article>
+          <article>
+            <strong>6</strong>
+            <h3>Years on that platform</h3>
+            <p>Personalised video and live voice, held through the holiday peak.</p>
+          </article>
+          <article>
+            <strong>10+</strong>
+            <h3>Banks</h3>
+            <p>Banking projects. Photographed work includes Santander and Banco Galicia.</p>
+          </article>
+          <article>
+            <strong>180M<span class="star">+</span></strong>
+            <h3>Personalised images</h3>
+            <p>Career total.<span class="star">*</span></p>
+          </article>
+          <article>
+            <strong>40M<span class="star">+</span></strong>
+            <h3>Personalised videos</h3>
+            <p>Career total.<span class="star">*</span></p>
+          </article>
+          <article>
+            <strong>€9.0M</strong>
+            <h3>VoIP, down to &lt;€0.5M</h3>
+            <p>Per year. Owner-reported.<span class="star">*</span></p>
+          </article>
+          <article>
+            <strong>185.2</strong>
+            <h3>Gbps, at 1.4 µs</h3>
+            <p>On-premise multi-node AI cluster fabric.</p>
+          </article>
+          <article>
+            <strong>2019</strong>
+            <h3>Naval drone prototype</h3>
+            <p>AI and GPS. Hull, propeller, Pi Zero, u-blox.</p>
+          </article>
+        </div>
+        <p class="note">*Owner-reported career totals. Not independently audited, and not assigned here to a single company. Years for the media and VoIP totals were not supplied.</p>
+      </section>
+
+      <section class="practice wrap" id="practice" aria-labelledby="practice-title">
+        <h2 id="practice-title">What the engagement is</h2>
+        <div class="practice-grid">
+          <article>
+            <h3>Consulting</h3>
+            <p>A problem with a shape. A system that answers it. Advice that can survive contact with production.</p>
+          </article>
+          <article>
+            <h3>Boards / Beiräte</h3>
+            <p>A seat where technology, risk, and the actual operation have to share one sentence.</p>
+          </article>
+          <article>
+            <h3>CTO / Chief AI Officer</h3>
+            <p>C-level ownership of the stack and of the artificial brains running on it, including agent swarms.</p>
+          </article>
+          <article>
+            <h3>Audits</h3>
+            <p>An honest reading of what the systems do, not what the diagram claims.</p>
+          </article>
+          <article>
+            <h3>Industry to cloud</h3>
+            <p>Vertical and horizontal integration with current technology, from the operation out to the cloud.</p>
+          </article>
+          <article>
+            <h3>Campaigns, when it counts</h3>
+            <p>Presidential campaigns advised on IT, marketing, communications, and dashboards.</p>
+          </article>
+        </div>
+        <ul class="marks">
+          <li><strong>Forbes 30 Promesas</strong><span>Nomination. Not a win.</span></li>
+          <li><strong>Hackathon</strong><span>Winner.</span></li>
+          <li><strong>Languages</strong><span>Spanish native · English fluent · German B1</span></li>
+          <li><strong>Base</strong><span>Frankfurt am Main. Open to relocation.</span></li>
+        </ul>
+      </section>
+
+      <section class="proof wrap" aria-labelledby="proof-title">
+        <h2 id="proof-title">Three frames</h2>
+        <div class="proof-grid">
+          <figure>
+            <img
+              src="../../inbox/media/images/coca-cola-christmas-hero.webp"
+              width="1280"
+              height="659"
+              alt="Coca-Cola Santa’s Call international digital Christmas platform."
+              fetchpriority="high"
+            />
+            <figcaption>Santa’s Call. Six years, seventeen countries, his platform.</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../../inbox/media/images/santander-studio-production.webp"
+              width="1280"
+              height="720"
+              alt="Live-action studio frame from a personalised video production for Santander."
+              loading="lazy"
+            />
+            <figcaption>Banking, on camera. One of 10+ bank projects.</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../../inbox/media/images/frank-engineering-workstation.webp"
+              width="1280"
+              height="960"
+              alt="Frank Escudero at a dual-monitor systems workstation."
+              loading="lazy"
+            />
+            <figcaption>Where the audits and the architectures get written.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Direct</h2>
+        <p class="ask">If the numbers match the problem, write.</p>
+        <p><a class="btn" href="mailto:frank@inkua.eu?subject=A%20conversation%20with%20Frank">Book a conversation · frank@inkua.eu</a></p>
+        <p class="sources">Sources, references and further information available on request — ideally face-to-face.</p>
+      </section>
+    </main>
+
+    <footer class="wrap site-footer">
+      <p>Design option B of 3. The live homepage is unchanged.</p>
+      <p><a href="../../">Live site</a> · <a href="../a/">Option A</a> · <a href="../c/">Option C</a></p>
+    </footer>
+  </body>
+</html>

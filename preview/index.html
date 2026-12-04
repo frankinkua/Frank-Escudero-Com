@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Homepage options — Frank Escudero</title>
+    <meta
+      name="description"
+      content="Three unpublished homepage designs for Frank Escudero. The live site at the root is unchanged."
+    />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <style>
+      @font-face {
+        font-family: "DM Sans";
+        src: url("../assets/fonts/dm-sans.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "DM Sans";
+        src: url("../assets/fonts/dm-sans-medium.ttf") format("truetype");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+      :root {
+        color-scheme: light;
+        --ink: #1a1814;
+        --muted: #5e584f;
+        --line: #e4dfd6;
+        --bg: #f7f5f0;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "DM Sans", "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.5;
+      }
+      a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+      .skip {
+        position: absolute;
+        left: 1rem;
+        top: -4rem;
+        background: #111;
+        color: #fff;
+        padding: 0.6rem 0.9rem;
+      }
+      .skip:focus { top: 0.6rem; }
+      main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+      p { color: var(--muted); }
+      h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 0.6rem; }
+      ol { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 0.8rem; }
+      li { border-top: 1px solid var(--line); padding-top: 0.9rem; }
+      a.card { color: inherit; text-decoration: none; display: block; }
+      a.card strong { display: block; font-size: 1.2rem; letter-spacing: -0.02em; }
+      a.card span { color: var(--muted); }
+      a.card:hover strong { text-decoration: underline; text-underline-offset: 0.18em; }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <main id="main" tabindex="-1">
+      <h1>Three homepage options</h1>
+      <p>
+        Drafts for Frank Escudero. Nothing here replaces the live homepage.
+        Pick one, then we iterate.
+      </p>
+      <ol>
+        <li>
+          <a class="card" href="a/">
+            <strong>A · Cinematic</strong>
+            <span>A dark hero and a story timeline, from 1996 to the work in front of him now.</span>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="b/">
+            <strong>B · Executive</strong>
+            <span>A clean, numbers-first page a board can read in five seconds.</span>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="c/">
+            <strong>C · Manifesto</strong>
+            <span>A warm letter about the person and the mission, with a path to InkuA.</span>
+          </a>
+        </li>
+      </ol>
+      <p><a href="../">Back to the live site</a></p>
+    </main>
+  </body>
+</html>
