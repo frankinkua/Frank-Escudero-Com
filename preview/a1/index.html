@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#0c0b09" />
+    <meta name="color-scheme" content="dark" />
+    <title>Frank Escudero — A1, story chapters</title>
+    <meta
+      name="description"
+      content="Frank Escudero. An online profile of life, experiences and stories, from the first artificial brains in 1996 through Santa’s Call, InkuA, and films still to be added."
+    />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../../assets/fonts/instrument-serif.ttf" as="font" type="font/ttf" crossorigin />
+    <style>
+      @font-face { font-family: "Instrument Serif"; src: url("../../assets/fonts/instrument-serif.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+      @font-face { font-family: "Instrument Serif"; src: url("../../assets/fonts/instrument-serif-italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+      @font-face { font-family: "DM Sans"; src: url("../../assets/fonts/dm-sans.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+      @font-face { font-family: "DM Sans"; src: url("../../assets/fonts/dm-sans-medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+      :root { color-scheme: dark; --bg: #0c0b09; --ink: #f6f1e8; --muted: #c9bbaa; --line: rgba(246,241,232,.16); --ember: #ff7a45; --serif: "Instrument Serif", Georgia, serif; --sans: "DM Sans", "Segoe UI", sans-serif; }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 1.05rem; line-height: 1.65; overflow-x: clip; }
+      img { max-width: 100%; height: auto; display: block; }
+      a { color: inherit; }
+      :focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
+      .skip { position: absolute; left: .75rem; top: -4rem; z-index: 20; background: var(--ink); color: var(--bg); padding: .7rem 1rem; text-decoration: none; }
+      .skip:focus { top: .75rem; }
+      [id] { scroll-margin-top: 5rem; }
+      .wrap { width: min(1080px, calc(100% - 2.4rem)); margin-inline: auto; }
+      header.bar { position: sticky; top: 0; z-index: 8; background: rgba(12,11,9,.92); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
+      header.bar .wrap { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; min-height: 3.6rem; }
+      .brand { font-family: var(--serif); font-size: 1.3rem; text-decoration: none; margin-right: auto; }
+      nav { display: flex; flex-wrap: wrap; gap: .2rem .8rem; }
+      nav a { color: var(--muted); text-decoration: none; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; min-height: 44px; display: inline-flex; align-items: center; }
+      nav a[aria-current="page"] { color: var(--ember); }
+      .hero { display: grid; gap: 1.5rem; padding: 2.4rem 0 3rem; }
+      .kicker { margin: 0 0 .8rem; color: var(--ember); letter-spacing: .16em; text-transform: uppercase; font-size: .75rem; }
+      h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(2.6rem, 6.4vw, 5.2rem); line-height: .96; letter-spacing: -.03em; }
+      h1 em { font-style: italic; }
+      .lede { color: var(--muted); max-width: 38rem; font-size: 1.12rem; }
+      .hero img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: center 68%; border-radius: 1.1rem; }
+      figcaption, .note, .sources { color: var(--muted); font-size: .9rem; }
+      .chapter { display: grid; gap: 1.2rem; padding: 2.6rem 0; border-top: 1px solid var(--line); }
+      .when { margin: 0; color: var(--ember); letter-spacing: .14em; text-transform: uppercase; font-size: .75rem; }
+      h2 { margin: .2rem 0 .4rem; font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1; letter-spacing: -.03em; }
+      .chapter p { margin: .4rem 0 0; color: var(--muted); }
+      .chapter > figure img { width: 100%; border-radius: .6rem; aspect-ratio: 16/10; object-fit: cover; }
+      .pair img { width: 100%; border-radius: .6rem; aspect-ratio: 4/5; object-fit: cover; object-position: center 20%; }
+      .pair { display: grid; gap: .8rem; }
+      .films { padding: 2.8rem 0 1rem; }
+      .film-row { display: grid; gap: 1rem; }
+      .film-card { border: 1px solid var(--line); padding: .8rem; }
+      .gate { aspect-ratio: 16/9; background: #14110e; display: grid; place-items: center; position: relative; margin-bottom: .7rem; }
+      .gate::before, .gate::after { content: ""; position: absolute; left: 0; right: 0; height: 16px; background: radial-gradient(circle, #3a3228 3px, transparent 3.4px) left center / 18px 16px repeat-x; }
+      .gate::before { top: 0; } .gate::after { bottom: 0; }
+      .gate span { letter-spacing: .18em; text-transform: uppercase; font-size: .78rem; color: var(--ember); }
+      .film-card h3 { margin: 0; font-size: 1.05rem; }
+      .film-card p { margin: .3rem 0 0; color: var(--muted); font-size: .92rem; }
+      .close { padding: 2.5rem 0 3.5rem; }
+      .close h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+      .mail { display: inline-flex; align-items: center; min-height: 48px; padding: .7rem 1.1rem; background: var(--ember); color: #1c0d07; text-decoration: none; border-radius: 999px; font-weight: 500; }
+      .mail:hover { background: #ff9268; }
+      footer { border-top: 1px solid var(--line); padding: 1.2rem 0 1.8rem; display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; justify-content: space-between; color: var(--muted); font-size: .88rem; }
+      footer a { color: var(--ink); }
+      @media (min-width: 800px) {
+        .hero { grid-template-columns: 1.15fr .85fr; align-items: end; padding-top: 3.5rem; }
+        .chapter.with-photo { grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; }
+        .chapter.flip .copy { order: 2; }
+        .pair { grid-template-columns: 1fr 1fr; }
+        .film-row { grid-template-columns: repeat(3, 1fr); }
+      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="bar">
+      <div class="wrap">
+        <a class="brand" href="#top">Frank Escudero</a>
+        <nav aria-label="Option A variations">
+          <a href="./" aria-current="page">A1 · Chapters</a>
+          <a href="../a2/">A2 · Journal</a>
+          <a href="../a3/">A3 · Films</a>
+          <a href="../">All</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero wrap" id="top">
+        <div>
+          <p class="kicker">An online profile · Life, experiences, stories</p>
+          <h1 id="headline">I solve problems and design <em>artificial brains</em> since 1996.</h1>
+          <p class="lede">I’m Frank Escudero. German-Argentine. Founder of InkuA. This page is the long version of a life: the work, the people, and the stories, told as chapters. The films I made will have a room of their own, once they are here.</p>
+        </div>
+        <figure>
+          <img src="../../inbox/media/images/frank-alpine-portrait.webp" width="960" height="1100" alt="Frank Escudero smiling in a dark jacket on a snowy slope." fetchpriority="high" />
+          <figcaption>Off the desk. The work did not stay indoors.</figcaption>
+        </figure>
+      </section>
+
+      <article class="chapter with-photo wrap">
+        <div class="copy">
+          <p class="when"><time datetime="1996">1996</time></p>
+          <h2>The first artificial brains</h2>
+          <p>Solving problems, and designing artificial brains. That is the sentence I would still use. The tools changed every few years. An on-premise cluster I built later measured 185.2&nbsp;Gbps at 1.4&nbsp;µs. The habit is older than the hardware.</p>
+        </div>
+        <figure>
+          <img src="../../inbox/media/images/ai-cluster-fabric.webp" width="1280" height="808" alt="Network view of an on-premise multi-node cluster showing 185.2 Gbps and 1.4 microsecond latency." loading="lazy" />
+          <figcaption>The fabric, years after the first attempt.</figcaption>
+        </figure>
+      </article>
+
+      <article class="chapter with-photo flip wrap">
+        <div class="copy">
+          <p class="when">Six years · 17 countries</p>
+          <h2>Santa’s Call</h2>
+          <p>Coca-Cola’s Christmas campaign. I ran it on my own full-stack personalised platform: video, live voice, and a clockwork studio you could walk through. Seventeen countries, six seasons. On Christmas Eve a 48-core, 252&nbsp;GB Ubuntu monitor sat at the dinner table so the holiday peak would hold.</p>
+        </div>
+        <figure>
+          <img src="../../inbox/media/images/coca-cola-santas-call-studio.webp" width="939" height="704" alt="Santa’s Call studio set with wooden gears, clocks, and a chandelier." loading="lazy" />
+          <figcaption>The set was a machine with a front door.</figcaption>
+        </figure>
+      </article>
+
+      <article class="chapter with-photo wrap">
+        <div class="copy">
+          <p class="when">10+ banks</p>
+          <h2>Rooms where money changes hands</h2>
+          <p>Banking projects for more than ten banks. Two of them I can show: Santander’s personalised-video studio, and Banco Galicia’s live commercial venue. The interesting part was never the logo. It was a person receiving something that had been made for them.</p>
+        </div>
+        <figure>
+          <img src="../../inbox/media/images/santander-studio-production.webp" width="1280" height="720" alt="Live-action studio frame from a personalised video production for Santander." loading="lazy" />
+          <figcaption>A branch, rebuilt as a set.</figcaption>
+        </figure>
+      </article>
+
+      <article class="chapter wrap">
+        <div class="copy">
+          <p class="when">Campaigns</p>
+          <h2>When the calendar is the story</h2>
+          <p>I advised presidential campaigns on IT, marketing, communications, and dashboards. The rooms were serious. The work was to make the picture true, and to make it true quickly.</p>
+        </div>
+      </article>
+
+      <article class="chapter with-photo flip wrap">
+        <div class="copy">
+          <p class="when"><time datetime="2019">2019</time></p>
+          <h2>A boat that knew where it was</h2>
+          <p>An AI and GPS naval drone prototype. Hull, engine, shaft, propeller. On the bench, a Raspberry Pi Zero wired to a u-blox GPS module. A small mind, asked to keep a heading.</p>
+        </div>
+        <figure>
+          <img src="../../inbox/media/images/drones-navales-hull-propeller.webp" width="552" height="414" alt="Naval drone hull on a workbench, with engine, shaft, and propeller." loading="lazy" />
+          <figcaption>2019. The hull, before the water.</figcaption>
+        </figure>
+      </article>
+
+      <article class="chapter with-photo wrap">
+        <div class="copy">
+          <p class="when">InkuA</p>
+          <h2>Talent has no postcode</h2>
+          <p>I founded InkuA, a civic non-profit. Workshops. An international group of us in the European Parliament in Brussels. I spoke on cybersecurity preparedness at the SETOFF workshop there. <a href="https://inkua.eu/">Visit InkuA</a>. <a href="https://setoff-project.eu/wp-content/uploads/2023/07/PR_3RD_WORKSHOP_June2023.pdf">The workshop press release</a>.</p>
+        </div>
+        <figure>
+          <img src="../../inbox/media/images/frank-brussels-parliament.webp" width="713" height="449" alt="Frank Escudero with an international InkuA group in the European Parliament in Brussels." loading="lazy" />
+          <figcaption>Brussels, with InkuA. March 2023.</figcaption>
+        </figure>
+      </article>
+
+      <article class="chapter wrap">
+        <div class="copy">
+          <p class="when">Ukraine</p>
+          <h2>During the invasion</h2>
+          <p>The NGO work reached Ukraine. I have also sat with politicians to talk about strengthening NGOs: how civic organisations hold, not only how they speak.</p>
+        </div>
+      </article>
+
+      <article class="chapter wrap">
+        <div class="copy">
+          <p class="when">Off the work</p>
+          <h2>The rest of the person</h2>
+          <p>A compound bow. Snow. A Rottweiler at home. Spanish is native, English is fluent, German is B1. Forbes 30 Promesas nominated a company I was part of — a nomination, not a win. Hackathon: Winner.</p>
+        </div>
+        <div class="pair">
+          <figure>
+            <img src="../../inbox/media/images/frank-archery-focus.webp" width="960" height="1200" alt="Frank Escudero holding a compound bow and a quiver." loading="lazy" />
+            <figcaption>Same attention. A different target.</figcaption>
+          </figure>
+          <figure>
+            <img src="../../inbox/media/images/frank-with-dog.webp" width="1062" height="942" alt="Frank Escudero at home beside his Rottweiler." loading="lazy" />
+            <figcaption>Off the clock.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <section class="films wrap" id="films" aria-labelledby="films-title">
+        <p class="kicker">Films I made</p>
+        <h2 id="films-title">The reel is waiting</h2>
+        <p class="lede">These frames are placeholders. The films I made are not on this page yet. A title, a year, and a link or a file will replace each gate. Nothing here plays.</p>
+        <div class="film-row">
+          <article class="film-card">
+            <div class="gate" aria-hidden="true"><span>Placeholder</span></div>
+            <h3>Placeholder 01</h3>
+            <p>Empty on purpose. Title, year, and a film still to come.</p>
+          </article>
+          <article class="film-card">
+            <div class="gate" aria-hidden="true"><span>Placeholder</span></div>
+            <h3>Placeholder 02</h3>
+            <p>Empty on purpose. A video file, or a YouTube or Vimeo link, still to come.</p>
+          </article>
+          <article class="film-card">
+            <div class="gate" aria-hidden="true"><span>Placeholder</span></div>
+            <h3>Placeholder 03</h3>
+            <p>Empty on purpose. A poster can replace this gate when the film is real.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="close wrap" id="write">
+        <p class="kicker">A quiet line, not a pitch</p>
+        <h2>If a story here is one you want continued, write.</h2>
+        <p class="lede">Personalised images passed 180M, and personalised videos passed 40M. A telephony run-rate went from €9.0M a year to &lt;€0.5M. Those figures are owner-reported, not independently audited, and not assigned here to one company.</p>
+        <p><a class="mail" href="mailto:frank@inkua.eu">frank@inkua.eu</a></p>
+        <p class="sources">Sources, references and further information available on request — ideally face-to-face.</p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>Variation A1. Option A, retold as chapters. The live homepage is unchanged.</p>
+      <p><a href="../a2/">A2</a> · <a href="../a3/">A3</a> · <a href="../a/">Original A</a> · <a href="../../">Live site</a></p>
+    </footer>
+  </body>
+</html>

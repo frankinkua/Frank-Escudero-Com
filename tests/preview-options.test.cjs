@@ -45,6 +45,23 @@ describe("homepage design options", () => {
     assert.match(build, /"preview"/);
   });
 
+  const variations = ["a1", "a2", "a3"].map((id) => ({
+    id,
+    html: fs.readFileSync(path.join(root, "preview", id, "index.html"), "utf8"),
+  }));
+
+  const profileBanned = [
+    /frankfurt/i,
+    /relocat/i,
+    /willing to move/i,
+    /\bhiring\b/i,
+    /\bhire\b/i,
+    /job-seek/i,
+    /open to relocation/i,
+    /\bcto\b/i,
+    /beir[aä]t/i,
+  ];
+
   for (const page of pages) {
     it(`option ${page.id} is a self-contained homepage draft`, () => {
       const text = page.html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
@@ -69,6 +86,33 @@ describe("homepage design options", () => {
       }
       assert.doesNotMatch(page.html, /\d{7,}/);
       assert.doesNotMatch(page.html, /\+\d{2}/);
+    });
+  }
+
+  for (const page of variations) {
+    it(`variation ${page.id} is a story profile without a location pitch`, () => {
+      const text = page.html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+      assert.match(text, /I solve problems and design artificial brains since 1996/);
+      assert.match(text, /Santa/);
+      assert.match(text, /17 countries|seventeen countries/i);
+      assert.match(text, /Ukraine/);
+      assert.match(text, /InkuA/);
+      assert.match(text, /2019/);
+      assert.match(text, /Placeholder/);
+      assert.match(page.html, /id="films"/);
+      assert.match(page.html, /frank@inkua\.eu/);
+      assert.match(
+        page.html,
+        /Sources, references and further information available on request — ideally face-to-face\./,
+      );
+      assert.doesNotMatch(page.html, /<script/i);
+      assert.doesNotMatch(page.html, /<iframe/i);
+      assert.doesNotMatch(page.html, /autoplay/i);
+      assert.equal((page.html.match(/<h1[\s>]/g) || []).length, 1);
+      for (const pattern of [...banned, ...profileBanned]) {
+        assert.doesNotMatch(page.html, pattern, pattern.toString());
+      }
+      assert.doesNotMatch(page.html, /\d{7,}/);
     });
   }
 });
