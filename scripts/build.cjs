@@ -30,6 +30,11 @@ for (const item of catalog.items)
     copy(item.local_path);
   }
 fs.writeFileSync(path.join(dest, ".nojekyll"), "");
+// Coming-soon mode: while coming-soon/index.html exists, it is published as the
+// home page. Delete the coming-soon folder to restore the full portfolio at /.
+const comingSoon = path.join(root, "coming-soon", "index.html");
+if (fs.existsSync(comingSoon))
+  fs.copyFileSync(comingSoon, path.join(dest, "index.html"));
 console.log(
   "Built approved site files only. Jules draft folders and repository metadata are excluded.",
 );
